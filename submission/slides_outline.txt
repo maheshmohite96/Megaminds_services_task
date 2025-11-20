@@ -1,0 +1,12 @@
+
+Slide 1: Title + Authors
+Slide 2: Problem Statement & Motivation
+Slide 3: Related Work (brief)
+Slide 4: Proposed Architecture (diagram)
+Slide 5: Edge-aware Fusion & Loss functions
+Slide 6: Dataset & Training Protocol
+Slide 7: Quantitative Results (tables)
+Slide 8: Qualitative Results (images)
+Slide 9: Ablation Study
+Slide 10: Limitations & Future Work
+Slide 11: Conclusion & Contact

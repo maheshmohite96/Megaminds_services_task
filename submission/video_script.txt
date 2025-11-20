@@ -1,0 +1,15 @@
+
+[0:00 - 0:30] Introduction
+- Greet and one-line problem statement: boundary-aware segmentation is important...
+[0:30 - 2:00] Motivation & Related Work
+- Briefly explain SegFormer, edge-aware methods...
+[2:00 - 5:00] Proposed Method (EdgeSegFormer)
+- Architecture overview, dual-branch decoder, edge-aware fusion
+[5:00 - 8:00] Implementation Details
+- Dataset (Pascal VOC 2012), preprocessing, loss functions
+[8:00 - 11:00] Results & Visualizations
+- Show qualitative comparisons, metrics tables
+[11:00 - 14:00] Ablation Study & Discussion
+- Baseline vs edge-loss vs full EdgeSegFormer
+[14:00 - 15:00] Conclusion & Future Work
+- Recap contributions and possible extensions

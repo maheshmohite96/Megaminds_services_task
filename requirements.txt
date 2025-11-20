@@ -1,0 +1,8 @@
+torch>=1.13
+torchvision
+numpy
+opencv-python
+matplotlib
+tqdm
+albumentations
+Pillow
